@@ -1,0 +1,14 @@
+# Frontend
+frontend/product-frontend/node_modules/
+frontend/product-frontend/dist/
+
+# Backend
+backend/productcatalog/target/
+
+# IDE
+.vscode/
+.idea/
+*.log
+
+# OS
+.DS_Store
